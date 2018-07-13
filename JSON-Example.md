@@ -1,6 +1,4 @@
-Welcome to the JSONExample wiki!
-
-JSONExample
+# Welcome to the JSONExample wiki!
 
 # Following are the instructions to run the app:
 
